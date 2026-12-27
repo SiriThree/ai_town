@@ -21,7 +21,6 @@ node SJTU-v23.1-server.cjs
 |---|---|
 | 运行包与演示脚本 | [release](release/) |
 | 前端、会话、角色授权、世界模拟 | [src](src/) |
-| SRS、SDD、STRIDE、编码、测试、部署与 AI 说明 | [28 页课程技术报告](docs/SJTU-WORLD-课程技术报告.pdf) |
 | 安全需求与测试对应 | [追踪矩阵](docs/TRACE.md) |
 | 核查清单和运维证据 | [发布检查](docs/RELEASE.md) |
 | UML 及演示用图 | [PlantUML](docs/)、[SVG 图源](docs/figures/) |
