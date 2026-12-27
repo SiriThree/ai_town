@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-27T15:17:02.212Z",
+  "node": "v26.13.0",
+  "results": [
+    {
+      "id": "F01",
+      "what": "四名用户注册",
+      "expected": 4,
+      "actual": 4,
+      "result": "PASS"
+    },
+    {
+      "id": "F02",
+      "what": "重复账号拒绝",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F03",
+      "what": "登录建立新会话",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S01",
+      "what": "短口令拒绝",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F04",
+      "what": "本机授予首位管理员",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S02",
+      "what": "初始授权不可重复使用",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F05",
+      "what": "创建社团",
+      "expected": "摄影部",
+      "actual": "摄影部",
+      "result": "PASS"
+    },
+    {
+      "id": "F06",
+      "what": "更名",
+      "expected": "摄影社",
+      "actual": "摄影社",
+      "result": "PASS"
+    },
+    {
+      "id": "S03",
+      "what": "保留最后一名负责人",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F07",
+      "what": "任命负责人",
+      "expected": "leader",
+      "actual": "leader",
+      "result": "PASS"
+    },
+    {
+      "id": "F08",
+      "what": "添加成员",
+      "expected": "member",
+      "actual": "member",
+      "result": "PASS"
+    },
+    {
+      "id": "S04",
+      "what": "非成员不可读取社团",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "S05",
+      "what": "成员不可发布",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S06",
+      "what": "负责人不能授予负责人权限",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F09",
+      "what": "发布公告",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "id": "S07",
+      "what": "含引号正文参数化往返",
+      "expected": "O'Brien <b>集合</b>",
+      "actual": "O'Brien <b>集合</b>",
+      "result": "PASS"
+    },
+    {
+      "id": "S08",
+      "what": "超长公告拒绝",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S09",
+      "what": "跨社团编辑被拒",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F10",
+      "what": "更新公告",
+      "expected": "北门",
+      "actual": "北门",
+      "result": "PASS"
+    },
+    {
+      "id": "F11",
+      "what": "撤下后成员不可见",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "F12",
+      "what": "归档无活动组织",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "id": "F13",
+      "what": "社团专属房间",
+      "expected": "社团_1",
+      "actual": "社团_1",
+      "result": "PASS"
+    },
+    {
+      "id": "S10",
+      "what": "未报名不能请假",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F14",
+      "what": "报名后可选活动",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "id": "S11",
+      "what": "禁止自批",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F15",
+      "what": "提交申请",
+      "expected": "待审",
+      "actual": "待审",
+      "result": "PASS"
+    },
+    {
+      "id": "S12",
+      "what": "禁止重复提交",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S13",
+      "what": "成员看不到他人事由",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "S14",
+      "what": "成员不可审批他人申请",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F16",
+      "what": "申请人撤回",
+      "expected": "撤回",
+      "actual": "撤回",
+      "result": "PASS"
+    },
+    {
+      "id": "F17",
+      "what": "负责人驳回",
+      "expected": "驳回",
+      "actual": "驳回",
+      "result": "PASS"
+    },
+    {
+      "id": "F18",
+      "what": "驳回后重提",
+      "expected": "待审",
+      "actual": "待审",
+      "result": "PASS"
+    },
+    {
+      "id": "F19",
+      "what": "申请人看到批准",
+      "expected": "批准",
+      "actual": "批准",
+      "result": "PASS"
+    },
+    {
+      "id": "S15",
+      "what": "已批不能再驳回",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S16",
+      "what": "普通成员无审计记录",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F20",
+      "what": "重启后批准状态保留",
+      "expected": "批准",
+      "actual": "批准",
+      "result": "PASS"
+    },
+    {
+      "id": "F21",
+      "what": "获批缺席关系分变化",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "F22",
+      "what": "普通缺席关系分变化",
+      "expected": -2,
+      "actual": -2,
+      "result": "PASS"
+    },
+    {
+      "id": "F23",
+      "what": "移除成员断开专属房间",
+      "expected": 4005,
+      "actual": 4005,
+      "result": "PASS"
+    },
+    {
+      "id": "F24",
+      "what": "审计包含审批允许和拒绝",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S17",
+      "what": "审计不记事由和密码",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "F25",
+      "what": "退出断线",
+      "expected": 4001,
+      "actual": 4001,
+      "result": "PASS"
+    },
+    {
+      "id": "F26",
+      "what": "修改密码",
+      "expected": 200,
+      "actual": 200,
+      "result": "PASS"
+    },
+    {
+      "id": "F27",
+      "what": "新密码重新登录",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "S18",
+      "what": "退出后会话注销",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "id": "S19",
+      "what": "密码变更清除旧会话",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "id": "S20",
+      "what": "近期审计禁止改删",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    }
+  ]
+}

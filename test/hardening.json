@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-27T15:25:18.785Z",
+  "ok": [
+    {
+      "id": "H01",
+      "claim": "读取固定页面，拒绝页面符号链接",
+      "result": "PASS"
+    },
+    {
+      "id": "H02",
+      "claim": "拒绝数据库链接，原文件不变",
+      "result": "PASS"
+    },
+    {
+      "id": "H03",
+      "claim": "数据库建立时权限为 0600",
+      "result": "PASS"
+    },
+    {
+      "id": "H04",
+      "claim": "拒绝数据库硬链接",
+      "result": "PASS"
+    },
+    {
+      "id": "H05",
+      "claim": "拒绝不正确的证书类型",
+      "result": "PASS"
+    },
+    {
+      "id": "H06",
+      "claim": "私钥对其他用户可读时拒绝启动",
+      "result": "PASS"
+    },
+    {
+      "id": "H07",
+      "claim": "首次授权文件只允许独占创建，完成后删除",
+      "result": "PASS"
+    },
+    {
+      "id": "H08",
+      "claim": "不会清除内容长度异常的授权文件",
+      "result": "PASS"
+    },
+    {
+      "id": "H09",
+      "claim": "拒绝链接目标被当作授权文件",
+      "result": "PASS"
+    },
+    {
+      "id": "H10",
+      "claim": "拒绝无效下标，保留零值及末项",
+      "result": "PASS"
+    },
+    {
+      "id": "H11",
+      "claim": "拒绝非 SQLite 数据及非规定扩展名",
+      "result": "PASS"
+    },
+    {
+      "id": "H12",
+      "claim": "拒绝指向其他文件的预置 WAL 链接",
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "file": "server22.mjs",
+    "messages": [
+      [
+        17,
+        "security/detect-non-literal-fs-filename",
+        "Found readFileSync from package \"node:fs\" with non literal argument at index 0"
+      ],
+      [
+        20,
+        "security/detect-non-literal-fs-filename",
+        "Found chmodSync from package \"node:fs\" with non literal argument at index 0"
+      ],
+      [
+        73,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        109,
+        "security/detect-non-literal-fs-filename",
+        "Found readFileSync from package \"node:fs\" with non literal argument at index 0"
+      ],
+      [
+        109,
+        "security/detect-non-literal-fs-filename",
+        "Found readFileSync from package \"node:fs\" with non literal argument at index 0"
+      ],
+      [
+        119,
+        "security/detect-non-literal-fs-filename",
+        "Found writeFileSync from package \"node:fs\" with non literal argument at index 0"
+      ],
+      [
+        126,
+        "security/detect-object-injection",
+        "Variable Assigned to Object Injection Sink"
+      ]
+    ]
+  },
+  {
+    "file": "office.mjs",
+    "messages": [
+      [
+        106,
+        "security/detect-object-injection",
+        "Function Call Object Injection Sink"
+      ]
+    ]
+  },
+  {
+    "file": "desk.js",
+    "messages": []
+  },
+  {
+    "file": "online22.js",
+    "messages": [
+      [
+        99,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        99,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ]
+    ]
+  },
+  {
+    "file": "social228.js",
+    "messages": [
+      [
+        10,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        98,
+        "security/detect-object-injection",
+        "Variable Assigned to Object Injection Sink"
+      ],
+      [
+        150,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        198,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        242,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        243,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        245,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        246,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        247,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        248,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ],
+      [
+        252,
+        "security/detect-object-injection",
+        "Generic Object Injection Sink"
+      ]
+    ]
+  },
+  {
+    "file": "world22.js",
+    "messages": []
+  }
+]

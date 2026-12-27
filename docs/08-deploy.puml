@@ -1,0 +1,40 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+left to right direction
+node "玩家终端" {
+[浏览器] as B
+}
+node "演示主机" {
+[Node.js :8231] as S
+database "SQLite 文件" as D
+[可选本地模型 :8221] as M
+}
+B --> S : 本机 HTTP / WS
+S --> D : 文件读写
+S --> M : 回环 HTTP
+[局域网终端] ..> S : 需证书的 HTTPS / WSS
+@enduml

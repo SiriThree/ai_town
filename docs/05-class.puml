@@ -1,0 +1,69 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+hide circle
+hide methods
+class "users" as U {
+id : INTEGER PK
+account : UNIQUE
+salt : TEXT
+key : BLOB
+}
+class "members" as M {
+cid + uid : PK
+role : leader / member
+}
+class "clubs" as C {
+id : INTEGER PK
+name : UNIQUE
+active : INTEGER
+}
+class "notices" as N {
+id : INTEGER PK
+cid / author : INTEGER
+body : TEXT
+}
+class "leaves" as L {
+cid + uid + event : UNIQUE
+status : TEXT
+reviewer : INTEGER
+}
+class "sessions" as S {
+hash : TEXT PK
+expiry : INTEGER
+}
+class "audit" as A {
+actor / stamp : INTEGER
+object / result : TEXT
+}
+U "1" -- "*" M
+M "*" -- "1" C
+U "1" -- "*" S
+C "1" -- "*" N
+C "1" -- "*" L
+U "1" -- "*" L : 申请
+U "0..1" -- "*" A
+@enduml

@@ -1,0 +1,49 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+left to right direction
+package "浏览器" {
+[三维校园与联机界面] as U
+[社团事务面板] as B
+}
+package "Node.js 应用进程" {
+[HTTP 与 WebSocket 入口] as G
+[社团权限与审批] as O
+[邀约与记忆] as A
+[世界时钟] as T
+}
+database "SQLite" as D
+[本机语言模型] as M
+U --> G : 登录、移动
+B --> G : 事务请求
+G --> O : 会话身份
+G --> A : 发言与报名
+A --> T : 读取时间
+A --> O : 查询批准状态
+O --> D : 业务与审计
+A --> D : 记忆与邀约
+A --> M : 限长对话
+@enduml

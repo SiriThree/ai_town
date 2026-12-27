@@ -1,0 +1,46 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+actor 玩家 as U
+participant 浏览器 as B
+participant server22 as S
+database SQLite as D
+U -> B : 输入游戏账号和口令
+B -> S : POST /api/login
+S -> S : Host、Origin、JSON、频率与格式校验
+S -> D : 参数化查询锁定时间、盐和派生值
+S -> S : scrypt 派生并比较
+alt 登录成功
+S -> D : 新建随机会话，写入摘要、到期时间和审计
+S --> B : HttpOnly Cookie 和句柄
+B -> S : WebSocket 握手带 Cookie，join 提交句柄
+S -> D : 查询会话和房间资格
+S --> B : ready 或拒绝进入
+else 失败
+S -> D : 记录失败并检查锁定阈值
+S --> B : 账号或口令错误统一返回 401，锁定返回 429
+end
+@enduml

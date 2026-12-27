@@ -1,0 +1,55 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+left to right direction
+rectangle "终端区" {
+rectangle "E1 学生" as A
+rectangle "E2 负责人" as B
+rectangle "E3 管理员" as C
+}
+rectangle "应用信任边界" {
+usecase "P1 会话核验" as P
+usecase "P2 社团授权与审批" as Q
+usecase "P3 邀约结算" as R
+}
+rectangle "本机存储边界" {
+database "D1 用户与会话" as D
+database "D2 社团与请假" as E
+database "D3 审计" as F
+database "D4 邀约与记忆" as G
+}
+A <--> P : F1 凭据与会话
+B --> P : F2 审批决定
+C --> P : F3 角色指令
+P <--> D : 会话摘要
+P --> Q : 身份与操作
+P --> R : 报名
+Q <--> E : 申请与状态
+Q --> F : 操作结果
+Q --> R : 是否获批
+R <--> G : 名单与分值
+R <--> [E4 本地模型] : 限长问答
+@enduml

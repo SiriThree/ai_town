@@ -1,0 +1,22 @@
+﻿编号,原位置,检查对象,处理方式,当前代码,复核依据
+A01,server22.mjs:17,页面地址,去掉 PAGE 覆盖，只读应用同目录页面，限制大小与可写权限,storage23.readAsset,H01、B04
+A02,server22.mjs:20,数据库权限,打开前拒绝链接，验证 SQLite 文件头，对描述符设 0600,storage23.prepareDb,H02–04、H11–12
+A03,server22.mjs:73,衣色编号,整数、非负及上界检查通过后才读衣色,landmarks22.pick,H10、F01
+A04,server22.mjs:109,证书读取,只接受普通文件，检查大小、PEM 标记及写权限,storage23.readAsset,H05、B01
+A05,server22.mjs:109,私钥读取,要求当前用户持有且组与其他用户无权限,storage23.readAsset,H06、B01
+A06,server22.mjs:119,授权文件,独占创建，限制权限、大小、后缀和链接数,storage23.writeClaim,H07–09、S02
+A07,server22.mjs:126,出生地点,跳转前使用统一地点范围检查，保留合法编号 0,landmarks22.gateAt,H10、联机
+A08,office.mjs:106,审批决定,只允许三种动作，显式映射状态，保留待审条件,office.apply,F16–19、S15
+A09,online22.js:99,学生服装,过滤非法快照行，再从已确认的居民对象读 fabric,online22.world,H10、快照
+A10,online22.js:99,学生配色,复用已验证对象提取 tint，移除第二次动态取值,online22.world,H10、快照
+A11,social228.js:10,AI 身份,按主持人和居民列表长度选取，无效编号无法进入对话,social228.person,H10、对话
+A12,social228.js:98,AI 所在地,读取计划时排除无效地点，定位使用 gateAt,social228.positions,H10、邀约
+A13,social228.js:150,邀约目的地,写入计划前核对地点，复用验证后的地点名,social228.propose,F14、邀约
+A14,social228.js:198,模型上下文,按有效角色取地点，缺失时回退到校园,social228.handle,本地模型
+A15,social228.js:242,靠近判断,使用主持人枚举的有界编号读取角色坐标,social228.tick,主动招呼
+A16,social228.js:243,离开范围,Map.delete 只清理当前 AI 的相遇计时,social228.tick,主动招呼
+A17,social228.js:245,首次相遇,Map.has 区分无记录和时间值为零,social228.tick,主动招呼
+A18,social228.js:246,记录相遇,Map.set 以数字键隔离角色计时,social228.tick,主动招呼
+A19,social228.js:247,招呼冷却,Map.get 读取同角色上次招呼时间,social228.tick,主动招呼
+A20,social228.js:248,更新招呼,Map.set 只更新本角色的招呼时刻,social228.tick,主动招呼
+A21,social228.js:252,主动邀约,Map.get 获取停留时长，保留 18 秒门槛,social228.tick,自主邀约

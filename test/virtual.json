@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27T13:36:10.307Z",
+  "host": "darwin",
+  "client": "Alpine 3.22 arm64 / Apple Virtualization NAT",
+  "protocol": "HTTPS + WSS",
+  "sources": [
+    {
+      "ip": "192.168.64.1",
+      "joins": 1
+    },
+    {
+      "ip": "192.168.64.3",
+      "joins": 2
+    }
+  ],
+  "roster": true,
+  "move": true,
+  "party": true,
+  "hello": [
+    "hello-0",
+    "hello-1"
+  ],
+  "guest": [
+    "V1 PASS HTTPS TLS TLS 1.3 secure cookie",
+    "VIRTUAL PASS roster, bidirectional chat and shared RSVP, round 1",
+    "V5 PASS WSS reconnect identity and saved yaw",
+    "VIRTUAL PASS roster, bidirectional chat and shared RSVP, round 2",
+    "GUEST_OK"
+  ]
+}

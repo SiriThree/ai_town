@@ -1,0 +1,16 @@
+#!/bin/busybox sh
+/bin/busybox mkdir -p /usr/sbin /usr/bin
+/bin/busybox --install -s
+mount -t proc proc /proc
+mount -t sysfs sys /sys
+mount -t devtmpfs dev /dev
+modprobe virtio_pci
+modprobe virtio_net
+modprobe virtio_rng
+ip link set lo up
+ip link set eth0 up
+udhcpc -nq -i eth0 -s /dhcp
+ip -4 addr show eth0
+if [ -e /client ];then /client;fi
+echo FINISHED
+poweroff -f

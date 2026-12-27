@@ -1,0 +1,50 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+left to right direction
+actor 学生 as S
+actor 社团负责人 as L
+actor 平台管理员 as A
+rectangle "SJTU WORLD  ·  社团事务" {
+usecase "注册、登录与退出" as U
+usecase "查看公告与报名" as V
+usecase "提交或撤回请假" as W
+usecase "管理成员与公告" as X
+usecase "批准或驳回请假" as Y
+usecase "维护社团与任命负责人" as Z
+usecase "查阅操作记录" as Q
+usecase "核验审批资格" as J
+Y ..> J : <<include>>
+}
+S -- U
+S -- V
+S -- W
+L -- X
+L -- Y
+A -- Z
+A -- Q
+S <|-- L
+@enduml

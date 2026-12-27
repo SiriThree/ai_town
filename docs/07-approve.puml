@@ -1,0 +1,45 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+actor 负责人 as L
+participant server22 as S
+participant office as O
+database SQLite as D
+participant social228 as A
+L -> S : approve 或 reject，附社团和申请编号
+S -> O : 已验证的连接身份
+O -> D : BEGIN IMMEDIATE，读角色与待审记录
+alt 同社负责人、非本人、报名仍有效
+O -> D : 写入决定与成功审计，提交
+O --> S : 返回最新列表
+S --> L : 显示操作结果
+else 条件不满足
+O -> D : 回滚，记录拒绝
+O --> L : 返回错误
+end
+A -> O : 超时未到，查询社团、邀约与玩家
+O --> A : 批准免扣，否则扣 2 分
+@enduml

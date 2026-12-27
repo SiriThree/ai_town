@@ -1,0 +1,45 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+left to right direction
+actor 未登录者 as E
+actor 已登录者 as U
+usecase "M1 冒用身份" as A #FFE8E6
+usecase "M2 跨社团访问" as B #FFE8E6
+usecase "M3 自批或重复审批" as C #FFE8E6
+usecase "M4 注入公告内容" as D #FFE8E6
+usecase "M5 抹去操作记录" as H #FFE8E6
+E -- A
+U -- B
+U -- C
+U -- D
+U -- H
+A <.. (口令锁定与会话核验) : 缓解
+B <.. (社团及对象双重过滤) : 缓解
+C <.. (核对申请人和待审状态) : 缓解
+D <.. (绑定参数与纯文本输出) : 缓解
+H <.. (限制查阅与改删) : 缓解
+@enduml

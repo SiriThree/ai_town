@@ -1,0 +1,28 @@
+storage23.mjs 6:non-literal-fs-filename,13:non-literal-fs-filename,56:non-literal-fs-filename
+PASS 12
+PASS identity, room isolation, movement, wave, chat, speed validation, shared clock + guide
+PASS identical student snapshots at library 6
+PASS replacement, empty world ticking, restart, pose + profile, 24h downtime → 3 campus days
+PASS shared reply 小王 本地模型 在交大，可以多学习摄影技巧和理论知识，并通过实践来提升自己。同时，拍摄时要注重构图、光线、
+PASS shared reply 小李 本地模型 我通常会进行篮球训练，以提高我的身体素质和运动技能。
+PASS identity, isolated memories, persisted invitation and recall
+PASS arrival, offline absence, room isolation, forgetting
+PASS proactive greeting, approach and preference-based invitation
+PASS nearby student [ 295, '苏语桐' ]
+checklife PASS
+agents-test PASS
+living-test PASS
+route-test PASS
+season-test PASS
+flow-test PASS
+hall-test PASS
+east-check PASS
+cross-test PASS
+v18-test PASS
+world20 PASS
+audit21 PASS
+paths16 PASS
+visit15 PASS
+street-test18 PASS
+light-test19 PASS
+longevity PASS

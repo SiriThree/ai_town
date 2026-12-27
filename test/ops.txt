@@ -1,0 +1,14 @@
+2026-12-27T15:16:58.497Z v26.13.0
+PASS B01 本地临时证书校验与 HTTPS 页面
+PASS B02 HSTS
+PASS B03 拒绝嵌入
+PASS B04 正文脚本摘要匹配 CSP
+PASS B05 来源和类型策略
+PASS B06 Cookie 属性
+PASS B07 认证响应不缓存
+PASS B08 数据库权限 0600
+PASS S22 口令派生存储
+PASS S23 预置四次失败后第五次锁定十分钟
+PASS R01 在线备份后异路径恢复，完整性和账号数正确
+PASS R02 恢复库启动
+PASS R03 回退原数据库配置并启动

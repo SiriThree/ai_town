@@ -1,0 +1,6 @@
+#!/bin/busybox sh
+if [ "$1" = bound ];then
+ ip addr add "$ip/24" dev "$interface"
+ ip route add default via "$router"
+ echo "$router" >/gateway
+fi

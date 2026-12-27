@@ -1,0 +1,1 @@
+for k in checklife agents-test living-test route-test season-test flow-test hall-test east-check cross-test v18-test world20 audit21 paths16 visit15 street-test18 light-test19 longevity;do node $k.mjs > $k.log 2>&1 && echo "$k PASS" || (echo "$k FAIL";tail -21 $k.log);done

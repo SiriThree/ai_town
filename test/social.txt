@@ -1,0 +1,9 @@
+PASS identity, room isolation, movement, wave, chat, speed validation, shared clock + guide
+PASS identical student snapshots at library 6
+PASS replacement, empty world ticking, restart, pose + profile, 24h downtime → 3 campus days
+PASS shared reply 小王 本地模型
+PASS shared reply 小李 本地模型
+PASS identity, isolated memories, persisted invitation and recall
+PASS arrival, offline absence, room isolation, forgetting
+PASS proactive greeting, approach and preference-based invitation
+PASS nearby student [ 295, '苏语桐' ]

@@ -1,0 +1,53 @@
+[
+  {
+    "file": "server22.mjs",
+    "messages": []
+  },
+  {
+    "file": "office.mjs",
+    "messages": []
+  },
+  {
+    "file": "desk.js",
+    "messages": []
+  },
+  {
+    "file": "online22.js",
+    "messages": []
+  },
+  {
+    "file": "social228.js",
+    "messages": []
+  },
+  {
+    "file": "world22.js",
+    "messages": []
+  },
+  {
+    "file": "storage23.mjs",
+    "messages": [
+      [
+        6,
+        "security/detect-non-literal-fs-filename",
+        "Found realpathSync from package \"node:fs\" with non literal argument at index 0",
+        30
+      ],
+      [
+        13,
+        "security/detect-non-literal-fs-filename",
+        "Found openSync from package \"node:fs\" with non literal argument at index 0",
+        11
+      ],
+      [
+        56,
+        "security/detect-non-literal-fs-filename",
+        "Found unlinkSync from package \"node:fs\" with non literal argument at index 0",
+        3
+      ]
+    ]
+  },
+  {
+    "file": "landmarks22.js",
+    "messages": []
+  }
+]

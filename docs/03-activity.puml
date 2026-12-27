@@ -1,0 +1,47 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName PingFang SC
+skinparam defaultFontSize 18
+skinparam shadowing false
+skinparam dpi 155
+skinparam backgroundColor White
+skinparam ArrowColor #46617B
+skinparam ArrowFontColor #284460
+skinparam ArrowFontSize 16
+skinparam DefaultFontColor #183450
+skinparam RoundCorner 8
+skinparam actorBorderColor #2C5274
+skinparam actorBackgroundColor #ECF4FA
+skinparam usecaseBackgroundColor #EDF4FA
+skinparam usecaseBorderColor #497294
+skinparam rectangleBorderColor #9FB2C4
+skinparam rectangleBackgroundColor White
+skinparam componentStyle rectangle
+skinparam componentBackgroundColor #EAF3FA
+skinparam componentBorderColor #356488
+skinparam sequenceMessageAlign center
+skinparam ParticipantBackgroundColor #EAF3FA
+skinparam ParticipantBorderColor #356488
+skinparam ActivityBackgroundColor #F1F6FA
+skinparam ActivityBorderColor #547691
+skinparam dpi 135
+start
+:加入社团房间并报名;
+repeat
+:填写或修改事由;
+if (已报名未到场，事由有效且可提交？) then (是)
+:新建或更新为待审，写入审计;
+else (否)
+:拒绝申请，记录拒绝;
+stop
+endif
+if (本社团负责人、非本人、申请与活动有效？) then (是)
+:写入审批决定和审计;
+else (否)
+:拒绝处理并记录，原状态不变;
+stop
+endif
+repeat while (驳回且选择重新申请？) is (是) not (否)
+:按到场情况与批准记录结算;
+stop
+@enduml
